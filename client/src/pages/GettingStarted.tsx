@@ -248,17 +248,17 @@ export default function GettingStarted() {
                 Enter Your Credentials
               </h3>
               <p className="text-muted-foreground font-body mb-4">
-                Open your IPTV app and enter the login information from your welcome email:
+                Open your IPTV app and enter the login information from your client portal:
               </p>
               <div className="bg-muted/30 rounded-xl p-4 space-y-2">
                 <p className="text-muted-foreground font-body">
-                  <strong className="text-foreground">Username:</strong> Provided in your email
+                  <strong className="text-foreground">Username:</strong> Found in your portal
                 </p>
                 <p className="text-muted-foreground font-body">
-                  <strong className="text-foreground">Password:</strong> Provided in your email
+                  <strong className="text-foreground">Password:</strong> Found in your portal
                 </p>
                 <p className="text-muted-foreground font-body">
-                  <strong className="text-foreground">Server URL:</strong> Provided in your email
+                  <strong className="text-foreground">Server URL:</strong> Found in your portal
                 </p>
               </div>
               <p className="text-sm text-muted-foreground mt-4">
